@@ -1,0 +1,166 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: 'Trebuchet MS', sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #ffe0ec,
+        #fff4f8,
+        #ffd6e7
+    );
+
+    overflow: hidden;
+}
+
+.card {
+    width: 90%;
+    max-width: 400px;
+    padding: 35px 22px;
+
+    text-align: center;
+
+    background: white;
+    border-radius: 25px;
+
+    box-shadow: 0 10px 40px #e9a4c3;
+}
+
+.emoji {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #e84383;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #bd3971;
+    font-size: 20px;
+    margin: 25px 0;
+    line-height: 1.5;
+}
+
+p {
+    color: #755267;
+    line-height: 1.6;
+    font-size: 25px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+button {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 30px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#yes {
+    background: #ff5b9b;
+    color: white;
+}
+
+#yes:hover {
+    background: #e84383;
+    transform: scale(1.08);
+}
+
+#no {
+    background: #eee;
+    color: #666;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.small {
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+/* POPUP JAHIL */
+.popup {
+    position: fixed;
+    display: none;
+    z-index: 10;
+
+    background: white;
+    color: #e84383;
+
+    padding: 13px 18px;
+    border-radius: 15px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    box-shadow: 0 5px 20px #e8a0bd;
+
+    animation: muncul 0.3s ease;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.gif-character {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.gif-character img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+p.small {
+    font-size: 25px;
+    margin-top: 15px;
+    color: #e84383;
+}
+
+p.end {
+    font-size: 20px;
+    margin-top: 15px;
+    color: #e84383;
+}
+
+.gif-malu {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+}
